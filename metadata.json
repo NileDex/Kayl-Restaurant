@@ -1,0 +1,5 @@
+{
+  "name": "Kaly Restaurant & Bar Lounge",
+  "description": "An exquisite upmarket restaurant and bar lounge in Victoria Island, Lagos, offering intercontinental dishes, premium cocktails, and a modern aesthetic with panoramic views.",
+  "requestFramePermissions": ["geolocation"]
+}
